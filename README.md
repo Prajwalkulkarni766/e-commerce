@@ -178,4 +178,4 @@ Create a .env file:
 
 
 
-Demo Video Link - ![Video Description](video/screen-capture.mp4)
+Demo Video Link - [Watch our demo video](https://www.youtube.com/watch?v=yammCbcfJjM)
