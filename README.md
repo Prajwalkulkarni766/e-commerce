@@ -177,4 +177,5 @@ Create a .env file:
 | GET    | `/api/products` | Get all products |
 
 
-Demo Video Link - ![Video Description](video/screen-capture.webm)
+
+Demo Video Link - ![Video Description](video/screen-capture.mp4)
